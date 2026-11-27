@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo de Drones | Foco no Alvo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="catalogoDrones.css">
+    <script src="catalogoDrones.js" defer></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="cabecalho-conteudo">
+            <a class="marca" href="index.html">
+                <img src="imgaens/logoTipo.png" alt="" width="70" height="70">
+                <span>Foco No Alvo <strong>Drones</strong></span>
+            </a>
+
+            <nav class="navegacao" aria-label="Navegação principal">
+                <a class="link-inicio" href="index.html">Página inicial</a>
+            </nav>
+
+            <a class="botao-contato-header" href="index.html#contato">Fale Conosco</a>
+        </div>
+    </header>
+
+    <main id="conteudo" class="catalogo">
+        <h1>Catálogo de Drones</h1>
+        <p class="introducao">
+            Encontre o drone certo para sua operação. Você pode selecionar
+            dois modelos para comparar suas especificações.
+        </p>
+
+        <section id="drones" aria-label="Drones do catálogo">
+            <div class="controles">
+                <div class="campo-busca">
+                    <label for="busca">Buscar drone</label>
+                    <input id="busca" type="search" placeholder="Ex.: Agras T40">
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria">
+                        <option value="">Todas as categorias</option>
+                    </select>
+                </div>
+
+                <button id="limpar-filtros" class="botao-limpar-filtros" type="button" hidden>
+                    Limpar filtros
+                </button>
+            </div>
+
+            <p id="resultados" class="resultados" role="status"></p>
+
+            <div class="grade">
+                <!-- Copie um article inteiro para adicionar outro drone. -->
+                <article class="card" id="agras-t40">
+                    <div class="foto foto-ampliada">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqSXj3GnMq2fJA4Uri_v8O7PEZA-S7XTLmfLrZAw3p3zMIooAa77xYsAlt&s=10"
+                            alt="Drone DJI Agras T40" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T40</h2>
+                        <p class="descricao">
+                            Drone agrícola para pulverização e distribuição de sólidos.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>40 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="foto">
+                        <img src="https://accurateagdrones.com/cdn/shop/files/kyuqc0se.png?v=1714477468"
+                            alt="Drone DJI Agras T50" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T50</h2>
+                        <p class="descricao">
+                            Drone agrícola com recursos de pulverização e distribuição.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>40 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www-cdn.djiits.com/cms/uploads/d12f5e0309fbe02b8b6dc1b86e325841.png"
+                            alt="Drone DJI Agras T10" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T10</h2>
+                        <p class="descricao">
+                            Pulverização com quatro bicos.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>8 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www-cdn.djiits.com/cms/uploads/d020384d3abffce754a70a3a45f61eee.png"
+                            alt="Drone DJI Agras T25" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T25</h2>
+                        <p class="descricao">
+                            Modelo compacto para lavouras.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>20 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www-cdn.djiits.com/cms/uploads/7c6f13e1acfc287638dbffa09016804a.png"
+                            alt="Drone DJI Agras T25P" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T25P</h2>
+                        <p class="descricao">
+                            Pulverização com até quatro bicos.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>20 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www-cdn.djiits.com/cms/uploads/825969b02311cd1296b12899186acc18.png"
+                            alt="Drone DJI Agras T30" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T30</h2>
+                        <p class="descricao">
+                            Pulverização com faixa de até 9 m.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>30 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www-cdn.djiits.com/cms/uploads/84a2763535c2cec29446c56047c103b8.png"
+                            alt="Drone DJI Agras T70P" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T70P</h2>
+                        <p class="descricao">
+                            Pulverização com faixa de até 11 m.
+                        </p>
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>70 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://wddrones.com.br/wp-content/uploads/2025/08/Design-sem-nome.png"
+                            alt="Drone DJI Agras T100" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Pulverização</span>
+                        <h2>DJI Agras T100</h2>
+                        <p class="descricao">
+                            Pulverização de alta vazão.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>100 L</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://se-cdn.djiits.com/tpc/uploads/spu_bundle/cover/c6d62d276b7ce7c3915c2077c851d2cb%40ultra.png"
+                            alt="Drone DJI Mavic 3 Enterprise (3E)" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Mapeamento</span>
+                        <h2>DJI Mavic 3 Enterprise (3E)</h2>
+                        <p class="descricao">
+                            Mapeamento com obturador mecânico.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>45 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Mapeamento aéreo</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://aerialsystemssupply.com/cdn/shop/files/imgi_76_mavic_3_multispectral_2.jpg?v=1771304117"
+                            alt="Drone DJI Mavic 3 Multispectral (3M)" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Mapeamento</span>
+                        <h2>DJI Mavic 3 Multispectral (3M)</h2>
+                        <p class="descricao">
+                            Sensores para analisar a vegetação.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>43 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Monitoramento de lavouras</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www-cdn.djiits.com/cms/uploads/ddb13d0c9690458f7da887e29a693de8.png"
+                            alt="Drone DJI Matrice 4E" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Mapeamento</span>
+                        <h2>DJI Matrice 4E</h2>
+                        <p class="descricao">
+                            Levantamentos aéreos com RTK.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>49 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Levantamento topográfico</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://www.embratop.com.br/wp-content/uploads/2024/11/Wingtra-One-GEN-II_Foto-01-600x600.jpg"
+                            alt="Drone WingtraOne GEN II" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Mapeamento</span>
+                        <h2>WingtraOne GEN II</h2>
+                        <p class="descricao">
+                            Asa fixa com decolagem vertical.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>59 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Mapeamento de grandes áreas</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://cdn.awsli.com.br/2500x2500/1342/1342848/produto/206386381/dji-m3t-beedrones-1-gaihdk.jpg"
+                            alt="Drone DJI Mavic 3 Thermal (3T)" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Inspeção</span>
+                        <h2>DJI Mavic 3 Thermal (3T)</h2>
+                        <p class="descricao">
+                            Drone compacto com câmera térmica.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>45 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Inspeção térmica</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://agstechnologies.vn/storage/dy/bs/dybs78w9pwfxjl5co5tcqa60efpf_M4T_Front_Top_View.jpg"
+                            alt="Drone DJI Matrice 4T" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Inspeção</span>
+                        <h2>DJI Matrice 4T</h2>
+                        <p class="descricao">
+                            Câmera térmica e medição a laser.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>49 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Inspeção visual e térmica</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+
+
+                <article class="card">
+                    <div class="foto foto-ampliada">
+                        <img src="https://cdn.shopify.com/s/files/1/0430/1081/8209/products/1_2cd3a18d-18d9-4b0b-8c8c-419aeba81663.png?v=1647899772"
+                            alt="Drone DJI Matrice 30T" loading="lazy">
+                        <span hidden>Imagem indisponível</span>
+                    </div>
+
+                    <div class="card-corpo">
+                        <span class="categoria">Inspeção</span>
+                        <h2>DJI Matrice 30T</h2>
+                        <p class="descricao">
+                            Inspeção à distância com zoom óptico.
+
+                        <dl class="ficha">
+                            <div>
+                                <dt>Atuonomia Máxima</dt>
+                                <dd>41 min</dd>
+                            </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Inspeção de infraestrutura</dd>
+                            </div>
+                        </dl>
+
+                        <div class="card-acoes">
+                            <button class="ver-detalhes" type="button">
+                                Ver detalhes
+                            </button>
+                            <a class="orcamento" href="index.html#contato">
+                                Pedir orçamento
+                            </a>
+                        </div>
+
+                        <label class="seletor">
+                            <input type="checkbox" autocomplete="off">
+                            Comparar este drone
+                        </label>
+                    </div>
+                </article>
+
+
+
+            </div>
+        </section>
+
+        <section class="ajuda" aria-labelledby="titulo-ajuda">
+            <div>
+                <h2 id="titulo-ajuda">Precisa de ajuda para escolher?</h2>
+                <p>Converse com nossa equipe sobre qual modelo atende à sua operação.</p>
+            </div>
+            <a class="botao-contato-ajuda" href="index.html#contato">Fale conosco</a>
+        </section>
+    </main>
+
+    <aside class="barra-comparacao" id="barra-comparacao" aria-label="Comparação de drones" hidden>
+        <p id="selecao" role="status"></p>
+        <div class="barra-acoes">
+            <button class="botao-limpar-selecao" id="limpar-selecao" type="button">
+                Limpar seleção
+            </button>
+            <button class="botao-comparar" id="comparar" type="button" disabled>
+                Comparar 2 drones
+            </button>
+        </div>
+    </aside>
+
+    <dialog id="janela" aria-labelledby="titulo-janela">
+        <form class="janela-topo" method="dialog">
+            <button class="botao-fechar" type="submit" autofocus>Fechar</button>
+        </form>
+        <h2 id="titulo-janela"></h2>
+        <div id="conteudo-janela"></div>
+    </dialog>
+    <template id="detalhes-agras-t40">
+        <div class="detalhes-t40">
+            <section class="bloco-t40" aria-labelledby="uso-t40">
+                <h3 id="uso-t40">O que ele faz no campo</h3>
+                <p>O Agras T40 pode pulverizar líquidos e distribuir sólidos, como fertilizantes granulados, com o sistema correspondente. Se sua equipe realiza as duas tarefas na safra, vale comparar o custo e o tempo de troca entre as configurações.</p>
+            </section>
+
+            <section class="bloco-t40" aria-labelledby="tanque-t40">
+                <h3 id="tanque-t40">O que significam os 40 litros na prática</h3>
+                <p>Os 40 litros indicam o volume do tanque por abastecimento. Como exemplo de cálculo, dividir 40 L por 10 L/ha resulta em 4 hectares teóricos. A cobertura real depende da taxa de aplicação e das condições da operação.</p>
+            </section>
+
+            <section class="bloco-t40" aria-labelledby="rotina-t40">
+                <h3 id="rotina-t40">Quando considerar esse modelo</h3>
+                <p>Considere o T40 se você alterna entre pulverização e distribuição de sólidos. Na comparação com outros modelos, leve em conta a área que precisa atender por dia, o tempo de reabastecimento e a disponibilidade de baterias e recarga no campo.</p>
+            </section>
+
+            <section class="galeria-t40" aria-labelledby="galeria-t40">
+                <h3 id="galeria-t40">O T40 em imagens</h3>
+                <figure class="bloco-t40">
+                    <img src="imgaens/agras-t40-vista-frontal.jpg"
+                        alt="Vista frontal do DJI Agras T40 com os braços abertos"
+                        width="2000" height="2000" loading="lazy">
+                    <figcaption>Vista frontal · Dronesense</figcaption>
+                </figure>
+                <figure class="bloco-t40">
+                    <img src="imgaens/agras-t40-vista-superior.png"
+                        alt="DJI Agras T40 visto de cima, com o tanque e as hélices em destaque"
+                        width="1400" height="1400" loading="lazy">
+                    <figcaption>Vista superior · Midwest Ag Drones</figcaption>
+                </figure>
+                <figure class="bloco-t40">
+                    <img src="imgaens/agras-t40-em-campo.webp"
+                        alt="DJI Agras T40 em voo, pulverizando uma lavoura"
+                        width="1536" height="864" loading="lazy">
+                    <figcaption>Pulverização em campo · Halo Robotics</figcaption>
+                </figure>
+            </section>
+
+            <details class="bloco-t40">
+                <summary>Ficha técnica</summary>
+                <dl class="ficha">
+                    <div><dt>Volume do tanque de pulverização</dt><dd>40 L</dd></div>
+                    <div><dt>Carga de pulverização</dt><dd>40 kg</dd></div>
+                    <div><dt>Carga de distribuição</dt><dd>50 kg (70 L)</dd></div>
+                </dl>
+                <a href="https://www.dji.com/t40/specs">Ver especificações completas na DJI</a>
+            </details>
+
+            <div class="bloco-t40">
+                <a class="orcamento" href="index.html#contato">Pedir orçamento</a>
+            </div>
+        </div>
+    </template>
+</body>
+
+</html>

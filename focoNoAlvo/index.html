@@ -10,6 +10,7 @@
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="inicial.js" defer></script>
 </head>
 
 <body>
@@ -24,10 +25,10 @@
             </div>
 
             <nav class="links-navegacao-header">
-                <a href="">Produtos</a>
-                <a href="">Depoimentos</a>
-                <a href="">Vantagens</a>
-                <a href="">Contato</a>
+                <a href="catalogoDrones.html" class="link-catalogo-drones">Catálogo de Drones</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#vantagens">Vantagens</a>
+                <a href="#contato">Contato</a>
             </nav>
 
             <a href="#contato" class="fale-conosco">Fale Conosco</a>
@@ -35,19 +36,19 @@
         </div>
     </header>
 
-    <main>
+    <main class="home">
 
-        <div class="conteudo-main">
+        <section class="conteudo-main etapa-home" aria-labelledby="titulo-abertura">
 
             <div class="text-conteudo-main">
-                <h1>Vitrine Oficial de Drones</h1>
+                <h1 id="titulo-abertura">Vitrine Oficial de Drones</h1>
                 <h2>Voe mais alto com o <br> drone certo para você</h2>
                 <p>Do plantio à aplicação de precisão: encontre a sulução ideial para<br>sua lavoura, com tecnologia,
                     eficiência, suporte especializado<br>e atendimento em toda a região.</p>
 
                 <div class="botoes-text-conteudo-main">
-                     <a href="#produtos" class="ver-drones">Ver Drones</a>
-                     <a href="#contato" class="falar-com-especialista">Falar com Especialista</a>
+                    <a href="#produtos" class="ver-drones">Ver Últimos Lançamentos</a>
+                    <a href="#contato" class="falar-com-especialista">Falar com Especialista</a>
                 </div>
 
                 <div class="status">
@@ -73,50 +74,45 @@
             <div class="drone-ilustrativo">
                 <img src="imgaens/drone-ilustrativo.png" alt="drone-ilustrativo">
             </div>
-        </div>
-
-        <section class="vantagens" id="vantagens">
-
-            <div class="vantagem">
-                <div class="icone-vantagem">
-                    <i class="bi bi-truck"></i>
-                </div>
-                <h3>Entrega rápida</h3>
-                <h4>Enviamos para todo o Brasil<br>com rastreio em tempo real.</h4>
-            </div>
-
-            <div class="vantagem">
-                <div class="icone-vantagem">
-                    <i class="bi bi-crosshair"></i>
-                </div>
-                <h3>Aplicação precisa</h3>
-                <h4>Technologias para aplicações<br>eficientes e direcionadas.</h4>
-            </div>
-
-            <div class="vantagem">
-                <div class="icone-vantagem">
-                    <i class="bi bi-headset"></i>
-                </div>
-                <h3>Suporte especializado</h3>
-                <h4>Atendimento profissional antes<br>durante e após o serviço.</h4>
-            </div>
-
-            <div class="vantagem">
-                <div class="icone-vantagem">
-                    <i class="bi bi-speedometer2"></i>
-                </div>
-                <h3>Mais eficiência</h3>
-                <h4> Maior produtividade e otimização<br>do trabalho na lavoura.</h4>
-            </div>
-
         </section>
 
-        <section class="nossa-linha" id="produtos">
+        <section class="vantagens etapa-home" id="vantagens" aria-labelledby="titulo-vantagens">
+            <div class="vantagens-conteudo">
+                <h2 id="titulo-vantagens">Mais precisão em cada aplicação</h2>
+                <img class="vantagens-foto" src="imgaens/drone-vantagens.webp"
+                    alt="Drone agrícola pulverizando sobre fileiras de uma lavoura"
+                    width="960" height="1200" loading="lazy" decoding="async">
+                <div class="vantagens-grade">
+                    <article class="vantagem">
+                        <span class="icone-vantagem" aria-hidden="true"><i class="bi bi-truck"></i></span>
+                        <h3>Entrega rápida</h3>
+                        <p>Enviamos para todo o Brasil com rastreio em tempo real.</p>
+                    </article>
+                    <article class="vantagem">
+                        <span class="icone-vantagem" aria-hidden="true"><i class="bi bi-crosshair"></i></span>
+                        <h3>Aplicação precisa</h3>
+                        <p>Tecnologia para aplicações eficientes e direcionadas.</p>
+                    </article>
+                    <article class="vantagem">
+                        <span class="icone-vantagem" aria-hidden="true"><i class="bi bi-headset"></i></span>
+                        <h3>Suporte especializado</h3>
+                        <p>Atendimento antes, durante e após o serviço.</p>
+                    </article>
+                    <article class="vantagem">
+                        <span class="icone-vantagem" aria-hidden="true"><i class="bi bi-speedometer2"></i></span>
+                        <h3>Mais eficiência</h3>
+                        <p>Mais produtividade e melhor aproveitamento do tempo na lavoura.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="nossa-linha etapa-home" id="produtos">
 
             <div class="texto-nossa-linha">
 
                 <span class="subtitulo-nossa-linha">
-                    NOSSA LINHA
+                    Últimos Lançamentos
                 </span>
 
                 <h2>
@@ -134,396 +130,138 @@
 
 
             <div class="lista-produtos">
-
-                <article class="card-produto">
-
+                <article class="card-produto card-lancamento">
                     <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
+                        <img src="https://static.wixstatic.com/media/3b2159_c9c6151217914daa805eff99969ca140~mv2.png/v1/fill/w_893%2Ch_563%2Cal_c/DJI%20Agras%20T55.png"
+                            alt="Drone DJI Agras T55" loading="lazy">
                     </div>
 
                     <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
+                        <span class="card-categoria">Pulverização</span>
+                        <h3>DJI Agras T55</h3>
+                        <p class="card-descricao">Pulverização e distribuição de sólidos.</p>
 
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
+                        <dl class="ficha-lancamento">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>50 L</dd>
                             </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
 
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
+                        <div class="acoes-lancamento">
+                            <a class="detalhes-lancamento" href="https://ag.dji.com/t55/specs" id="abrir-t55" aria-haspopup="dialog"
+                                aria-label="Ver detalhes do DJI Agras T55">Ver detalhes</a>
+                            <a class="orcamento-lancamento" href="#contato"
+                                aria-label="Pedir orçamento do DJI Agras T55">Pedir orçamento</a>
                         </div>
-
                     </div>
-
                 </article>
 
-
-
-                <article class="card-produto">
-
+                <article class="card-produto card-lancamento">
                     <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
+                        <img src="https://superiores.com/cdn/shop/files/T100-Dual_Spray-100L-Static-1.png?v=1757449211"
+                            alt="Drone DJI Agras T100" loading="lazy">
                     </div>
 
                     <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
+                        <span class="card-categoria">Pulverização</span>
+                        <h3>DJI Agras T100</h3>
+                        <p class="card-descricao">Pulverização de alta vazão.</p>
 
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
+                        <dl class="ficha-lancamento">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>100 L</dd>
                             </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
 
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
+                        <div class="acoes-lancamento">
+                            <a class="detalhes-lancamento" href="https://www.dji.com/support/product/t100"
+                                aria-label="Ver detalhes do DJI Agras T100">Ver detalhes</a>
+                            <a class="orcamento-lancamento" href="#contato"
+                                aria-label="Pedir orçamento do DJI Agras T100">Pedir orçamento</a>
                         </div>
-
                     </div>
-
                 </article>
 
-
-
-                <article class="card-produto">
-
+                <article class="card-produto card-lancamento">
                     <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
+                        <img src="https://showroom.vinomatos.com/2900-large_default/drone-dji-t70p-pulverizador-agricola.jpg"
+                            alt="Drone DJI Agras T70P" loading="lazy">
                     </div>
 
                     <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
+                        <span class="card-categoria">Pulverização</span>
+                        <h3>DJI Agras T70P</h3>
+                        <p class="card-descricao">Faixa de aplicação de até 11 m.</p>
 
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
+                        <dl class="ficha-lancamento">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>70 L</dd>
                             </div>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
+                            </div>
+                        </dl>
 
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
+                        <div class="acoes-lancamento">
+                            <a class="detalhes-lancamento" href="https://ag.dji.com/t70p/specs"
+                                aria-label="Ver detalhes do DJI Agras T70P">Ver detalhes</a>
+                            <a class="orcamento-lancamento" href="#contato"
+                                aria-label="Pedir orçamento do DJI Agras T70P">Pedir orçamento</a>
                         </div>
-
                     </div>
-
                 </article>
 
-
-
-
-                <article class="card-produto">
-
+                <article class="card-produto card-lancamento">
                     <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
+                        <img src="https://www.flyingglass.com.au/wp-content/uploads/2025/07/DJI-AGRAS-T25P.jpg"
+                            alt="Drone DJI Agras T25P" loading="lazy">
                     </div>
 
                     <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
+                        <span class="card-categoria">Pulverização</span>
+                        <h3>DJI Agras T25P</h3>
+                        <p class="card-descricao">Pulverização com até quatro bicos.</p>
 
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
+                        <dl class="ficha-lancamento">
+                            <div>
+                                <dt>Tanque</dt>
+                                <dd>20 L</dd>
                             </div>
-
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <article class="card-produto">
-
-                    <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
-                    </div>
-
-                    <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
-
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
+                            <div>
+                                <dt>Uso principal</dt>
+                                <dd>Pulverização agrícola</dd>
                             </div>
+                        </dl>
 
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
+                        <div class="acoes-lancamento">
+                            <a class="detalhes-lancamento" href="https://ag.dji.com/t25p/specs"
+                                aria-label="Ver detalhes do DJI Agras T25P">Ver detalhes</a>
+                            <a class="orcamento-lancamento" href="#contato"
+                                aria-label="Pedir orçamento do DJI Agras T25P">Pedir orçamento</a>
                         </div>
-
                     </div>
-
                 </article>
-
-
-                <article class="card-produto">
-
-                    <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
-                    </div>
-
-                    <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
-
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
-                            </div>
-
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <article class="card-produto">
-
-                    <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
-                    </div>
-
-                    <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
-
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
-                            </div>
-
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-
-                <article class="card-produto">
-
-                    <div class="card-imagem">
-                        <span class="card-categoria">Profissional</span>
-                        <img src="imgaens/drone1.png" alt="Drone Vision Pro">
-                    </div>
-
-                    <div class="card-conteudo">
-                        <h3>Drone Vision Pro</h3>
-                        <p class="card-descricao">Alta qualidade de imagem e estabilidade para aplicações profissionais.
-                        </p>
-
-                        <div class="card-especificacoes">
-
-                            <span>
-                                <i class="bi bi-camera-video"></i>
-                                4K Ultra HD
-                            </span>
-
-                            <span>
-                                <i class="bi bi-broadcast"></i>
-                                Transmissão 10 km
-                            </span>
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Voo de 32 min
-                            </span>
-
-                        </div>
-
-                        <div class="card-rodape">
-                            <div class="card-preco">
-                                <small>A partir de</small>
-                                <strong>R$ 4.999,00</strong>
-                            </div>
-
-                            <button class="botao-produto">
-                                Ver produto
-                            </button>
-                        </div>
-
-                    </div>
-
-                </article>
-
             </div>
 
         </section>
 
-        <section class="depoimentos" id="depoimentos">
+        <section class="depoimentos etapa-home" id="depoimentos" aria-labelledby="titulo-depoimentos">
 
             <div class="text-depoimentos">
                 <h1>DEPOIMENTOS</h1>
-                <h2>Quem comprou, recomenda</h2>
+                <h2 id="titulo-depoimentos">Quem comprou, recomenda</h2>
             </div>
 
             <div class="lista-depoimentos">
@@ -545,6 +283,7 @@
                         </p>
 
                         <div class="usuario-depoimentos">
+                            <span class="iniciais-depoimento" aria-hidden="true">MS</span>
                             <strong>Marcos Silva</strong>
                             <small>Foz do Iguaçu, PR</small>
                         </div>
@@ -569,6 +308,7 @@
                         </p>
 
                         <div class="usuario-depoimentos">
+                            <span class="iniciais-depoimento" aria-hidden="true">CE</span>
                             <strong>Carlos Eduardo</strong>
                             <small>Cascavel, PR</small>
                         </div>
@@ -593,6 +333,7 @@
                         </p>
 
                         <div class="usuario-depoimentos">
+                            <span class="iniciais-depoimento" aria-hidden="true">FA</span>
                             <strong>Fernanda Alves</strong>
                             <small>Toledo, PR</small>
                         </div>
@@ -602,10 +343,15 @@
 
             </div>
 
+            <div class="chamada-depoimentos">
+                <p>Qual drone faz sentido para a sua lavoura?</p>
+                <a href="#contato" class="fale-conosco">Fale com a equipe</a>
+            </div>
+
         </section>
 
 
-        <section class="fale-com-equipe" id="contato">
+        <section class="fale-com-equipe etapa-home" id="contato">
 
             <div class="text-lista-contatos-fale-com-equipe">
 
@@ -761,6 +507,62 @@
 
     </footer>
 
+    <dialog class="janela-lancamento" id="detalhes-t55" aria-labelledby="titulo-t55">
+        <form class="janela-lancamento-topo" method="dialog">
+            <button class="modal-fechar" type="submit" autofocus>Fechar</button>
+        </form>
+        <h2 id="titulo-t55">DJI Agras T55</h2>
+
+        <div class="janela-lancamento-rolagem">
+            <div class="janela-lancamento-conteudo">
+                <section class="bloco-lancamento">
+                    <h3>O que ele faz no campo</h3>
+                    <p>O Agras T55 pulveriza líquidos e, com o sistema de distribuição instalado, aplica materiais granulados. Se sua operação alterna essas tarefas ao longo da safra, compare o tempo de troca e limpeza entre as duas configurações.</p>
+                </section>
+
+                <section class="bloco-lancamento">
+                    <h3>O que significam os 50 litros na prática</h3>
+                    <p>O tanque padrão comporta 50 litros. Em um exemplo de cálculo, a 10 L/ha, esse volume corresponde a 5 hectares por abastecimento. É uma estimativa pelo volume, e a cobertura real depende da taxa de aplicação e das condições da operação.</p>
+                </section>
+
+                <section class="bloco-lancamento">
+                    <h3>Quando considerar esse modelo</h3>
+                    <p>Compare o T55 se você precisa alternar entre líquidos e granulados e quer planejar menos paradas para reabastecer. Para estimar o rendimento diário, coloque na conta o trajeto até o ponto de abastecimento, as trocas de bateria e a estrutura de recarga em campo.</p>
+                </section>
+
+                <section aria-labelledby="galeria-t55" class="galeria-lancamento">
+                    <h3 id="galeria-t55">O T55 em imagens</h3>
+                    <figure class="bloco-lancamento">
+                        <img src="imgaens/agras-t55-produto.webp" width="893" height="563" alt="Vista superior do T55 com acessórios" loading="lazy">
+                        <figcaption>Vista superior e acessórios · Ag Spray Drones</figcaption>
+                    </figure>
+                    <figure class="bloco-lancamento">
+                        <img src="imgaens/agras-t55-campo.webp" width="1920" height="1080" alt="T55 com braços abertos em uma pista junto à lavoura" loading="lazy">
+                        <figcaption>Vista frontal em campo · AgDrone.au</figcaption>
+                    </figure>
+                    <figure class="bloco-lancamento">
+                        <img src="imgaens/agras-t55-extra.webp" width="1386" height="1040" alt="Operador junto ao T55 e ao veículo de apoio" loading="lazy">
+                        <figcaption>Preparação do drone em campo · FoodTechX</figcaption>
+                    </figure>
+                </section>
+
+                <details class="bloco-lancamento">
+                    <summary>Ficha técnica</summary>
+                    <dl class="modal-ficha">
+                        <div><dt>Tanque de pulverização padrão</dt><dd>50 L</dd></div>
+                        <div><dt>Bicos na configuração padrão</dt><dd>2</dd></div>
+                        <div><dt>Peso com bateria DB1050 na configuração padrão</dt><dd>45 kg</dd></div>
+                        <div><dt>Dimensões com braços e hélices dobrados</dt><dd>1.120 × 896 × 934 mm</dd></div>
+                    </dl>
+                    <a href="https://ag.dji.com/t55/specs">Ver especificações completas na DJI</a>
+                </details>
+
+                <div class="bloco-lancamento">
+                    <a class="modal-orcamento" id="orcamento-t55" href="#contato">Pedir orçamento</a>
+                </div>
+            </div>
+        </div>
+    </dialog>
 </body>
 
 </html>
